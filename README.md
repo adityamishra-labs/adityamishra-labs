@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi there, I'm Aditya 👋
 
-<!--
-**adityamishra-labs/adityamishra-labs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I work at the intersection of **business, operations, and data analysis**.
 
-Here are some ideas to get you started:
+Currently focused on:
+- Building KPI-driven dashboards for business decision support
+- Analyzing operational performance and profitability
+- Strengthening analytics skills with SQL and Power BI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects
+- **Business Performance KPI Dashboard (Excel)**  
+  Operational analysis of revenue, margins, delivery efficiency, and returns  
+  👉 See pinned repository above
+
+### Tools
+- Microsoft Excel (Advanced Pivot Tables, KPI Dashboards)
+- SQL (In Progress)
+- Power BI (In Progress)
+
+### Interests
+Business Analysis • Operations • Strategy • Performance Optimization
+
